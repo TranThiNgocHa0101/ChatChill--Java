@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="606.0" prefWidth="1172.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.chatchill.Client.ControllerClient">
+    <children>
+        <AnchorPane prefHeight="200.0" prefWidth="200.0">
+            <children>
+                <BorderPane layoutX="350.0" layoutY="195.0" prefHeight="606.4" prefWidth="1172.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <left>
+                        <AnchorPane prefHeight="610.0" prefWidth="222.0" style="-fx-background-color: grey;" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane prefHeight="158.0" prefWidth="222.0" style="-fx-background-color: cyan;" styleClass="rounded-bottom-border" stylesheets="@../Client/Client.css" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <ImageView fitHeight="54.0" fitWidth="52.0" layoutX="75.0" layoutY="15.0">
+                                            <image>
+                                                <Image url="@../Client/image/chat1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fitHeight="55.0" fitWidth="55.0" layoutX="101.0" layoutY="14.0">
+                                            <image>
+                                                <Image url="@../Client/image/music1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <Label alignment="CENTER" layoutX="48.0" layoutY="95.0" prefHeight="18.0" prefWidth="74.0" text="Welcome, ">
+                                            <font>
+                                                <Font name="Cambria Bold" size="14.0" />
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="Username" layoutX="119.0" layoutY="92.0" prefHeight="24.0" prefWidth="54.0" text="User">
+                                            <font>
+                                                <Font name="Cambria Bold" size="14.0" />
+                                            </font>
+                                        </Label>
+                                    </children>
+                                </AnchorPane>
+                                <AnchorPane layoutY="164.0" prefHeight="442.0" prefWidth="222.0" style="-fx-background-color: cyan;" styleClass="rounded-top-border" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="164.0">
+                                    <children>
+                                        <Button fx:id="homeBtn" layoutX="31.0" layoutY="74.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="47.0" prefWidth="144.0" />
+                                        <ImageView fitHeight="26.0" fitWidth="35.0" layoutX="86.0" layoutY="85.0">
+                                            <image>
+                                                <Image url="@../Client/image/home1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <Button fx:id="searchBtn" layoutX="33.0" layoutY="159.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="47.0" prefWidth="140.0" />
+                                        <Button fx:id="playsitBtn" layoutX="32.0" layoutY="252.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="44.0" prefWidth="142.0" />
+                                        <ImageView fitHeight="29.0" fitWidth="39.0" layoutX="86.0" layoutY="168.0">
+                                            <image>
+                                                <Image url="@../Client/image/search1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fitHeight="23.0" fitWidth="36.0" layoutX="90.0" layoutY="263.0">
+                                            <image>
+                                                <Image url="@../Client/image/lib1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <Button fx:id="lognout" layoutX="86.0" layoutY="363.0" mnemonicParsing="false" onAction="#lognout" prefHeight="37.0" prefWidth="40.0" styleClass="button3" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="41.799999999999976" AnchorPane.leftAnchor="86.0" AnchorPane.rightAnchor="95.19999999999999" />
+                                        <ImageView fitHeight="20.0" fitWidth="22.0" layoutX="95.0" layoutY="372.0" AnchorPane.bottomAnchor="50.39999999999998" AnchorPane.leftAnchor="95.0" AnchorPane.rightAnchor="104.4">
+                                            <image>
+                                                <Image url="@../Client/image/sign-out.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </left>
+                    <center>
+                        <AnchorPane prefHeight="606.0" prefWidth="693.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane fx:id="dashboard" layoutX="2.0" prefHeight="606.0" prefWidth="698.0" style="-fx-background-color: #f0fafc;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.39999999999997726" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane layoutX="3.2" layoutY="4.0" prefHeight="200.0" prefWidth="662.0" style="-fx-background-color: white;" styleClass="border1" stylesheets="@../Client/Client.css" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="11.0" AnchorPane.topAnchor="4.0">
+                                            <children>
+                                                <ImageView fitHeight="195.0" fitWidth="464.0" layoutX="7.0" layoutY="5.0" styleClass="img-rounded">
+                                                    <image>
+                                                        <Image url="@../Client/image/hinh-anh-not-nhac-dep-nhat_051355631.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                                <Label layoutX="25.0" layoutY="24.0" prefHeight="18.0" prefWidth="198.0" text="Bài hát yêu thích của bạn">
+                                                    <font>
+                                                        <Font name="Times New Roman" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <Button fx:id="hothitBtn" layoutX="132.0" layoutY="135.0" mnemonicParsing="false" onAction="#hothitbtn" prefHeight="43.0" prefWidth="116.0" text="Playlist">
+                                                    <font>
+                                                        <Font name="Cambria Bold" size="18.0" />
+                                                    </font>
+                                                </Button>
+                                                <ImageView fitHeight="196.0" fitWidth="370.0" layoutX="269.0" layoutY="5.0" AnchorPane.rightAnchor="6.0">
+                                                    <image>
+                                                        <Image url="@image/img.png" />
+                                                    </image>
+                                                </ImageView>
+                                                <AnchorPane layoutX="357.0" layoutY="4.0" prefHeight="204.0" prefWidth="272.0">
+                                                    <children>
+                                                        <ImageView fitHeight="195.0" fitWidth="366.0" layoutX="-94.0" layoutY="1.0" AnchorPane.bottomAnchor="8.199999999999989" AnchorPane.topAnchor="1.0">
+                                                            <image>
+                                                                <Image url="@../Client/image/maxresdefault.jpg" />
+                                                            </image>
+                                                        </ImageView>
+                                                    </children>
+                                                </AnchorPane>
+                                            </children>
+                                        </AnchorPane>
+                                        <ScrollPane layoutX="4.8" layoutY="214.0" prefHeight="383.0" prefWidth="632.0" styleClass="rounded-top-border2" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="12.0" AnchorPane.topAnchor="223.2">
+                                            <content>
+                                                <GridPane fx:id="dash_gridPane" prefHeight="50.0" prefWidth="202.0" style="-fx-background-color: #f0fafc;">
+                                                    <rowConstraints>
+                                                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                                    </rowConstraints>
+                                                </GridPane>
+                                            </content>
+                                        </ScrollPane>
+                                    </children>
+                                </AnchorPane>
+                                <StackPane fx:id="stackSearch" prefWidth="676.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane fx:id="searchform" prefHeight="606.0" prefWidth="676.0" style="-fx-background-color: grey;">
+                                            <children>
+                                                <TextField fx:id="search" layoutX="167.0" layoutY="29.0" prefHeight="58.0" prefWidth="369.0" promptText="What do you want to play?" styleClass="search-bt" stylesheets="@../Client/Client.css" AnchorPane.leftAnchor="167.19999999999993" AnchorPane.rightAnchor="139.39999999999998">
+                                                    <font>
+                                                        <Font name="Arial" size="14.0" />
+                                                    </font>
+                                                </TextField>
+                                                <VBox fx:id="searchContainer" layoutX="6.4" layoutY="119.2" prefHeight="487.0" prefWidth="659.0" spacing="10.0" style="-fx-background-color: grey;" styleClass="SC-border" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="3.0" AnchorPane.leftAnchor="6.0" AnchorPane.rightAnchor="6.0">
+                                                    <children>
+                                                        <Label fx:id="hearlb" alignment="CENTER" prefHeight="50.0" prefWidth="186.0" styleClass="border2" stylesheets="@../Client/Client.css" text="You can hear">
+                                                            <font>
+                                                                <Font name="Cambria Bold Italic" size="18.0" />
+                                                            </font>
+                                                        </Label>
+                                                        <ScrollPane fx:id="scrollmenu" maxHeight="1000.0" prefHeight="433.0" prefWidth="647.0" styleClass="SC-border" stylesheets="@../Client/Client.css">
+                                                            <content>
+                                                                <GridPane fx:id="menu_gridPane" prefHeight="58.0" prefWidth="161.0">
+                                                                    <columnConstraints>
+                                                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                                                    </columnConstraints>
+                                                                </GridPane>
+                                                            </content>
+                                                        </ScrollPane>
+                                                    </children>
+                                                </VBox>
+                                                <ImageView fitHeight="36.0" fitWidth="37.0" layoutX="179.0" layoutY="37.0">
+                                                    <image>
+                                                        <Image url="@../../../../../Chatchill(1)/src/main/resources/Client/image/search2.png" />
+                                                    </image>
+                                                </ImageView>
+                                                <ScrollPane fx:id="scrollmenu1" layoutX="5.0" layoutY="105.0" prefHeight="504.0" prefWidth="665.0" style="-fx-background-color: trandition;" styleClass="search-lb" stylesheets="@../../../../../Chatchill(1)/src/main/resources/Client/Client.css" visible="false" AnchorPane.bottomAnchor="0.6000000000000227" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="101.60000000000002">
+                                                    <content>
+                                                        <GridPane fx:id="searchSuggestionsGridPane" prefHeight="58.0" prefWidth="161.0">
+                                                            <columnConstraints>
+                                                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                                            </columnConstraints>
+                                                        </GridPane>
+                                                    </content>
+                                                </ScrollPane>
+                                            </children>
+                                        </AnchorPane>
+                                    </children>
+                                </StackPane>
+                                <AnchorPane fx:id="hithot" prefHeight="599.0" prefWidth="669.0" style="-fx-background-color: grey;" visible="false" AnchorPane.bottomAnchor="2.3999999999999773" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <ScrollPane layoutX="2.4" layoutY="80.8" prefHeight="522.0" prefWidth="644.0" AnchorPane.bottomAnchor="1.0" AnchorPane.leftAnchor="2.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="81.0">
+                                            <content>
+                                                <GridPane fx:id="gril_hothit" prefHeight="254.0" prefWidth="573.0">
+                                                    <columnConstraints>
+                                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="250.0" prefWidth="250.0" />
+                                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="250.0" prefWidth="250.0" />
+                                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="250.0" prefWidth="250.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" minWidth="250.0" prefWidth="250.0" />
+                                                    </columnConstraints>
+                                                    <rowConstraints>
+                                                        <RowConstraints minHeight="253.0" prefHeight="253.0" vgrow="SOMETIMES" />
+                                                    </rowConstraints>
+                                                </GridPane>
+                                            </content>
+                                        </ScrollPane>
+                                        <Label alignment="CENTER" layoutX="203.0" layoutY="14.0" prefHeight="51.0" prefWidth="240.0" text="Your playlist" AnchorPane.leftAnchor="203.0" AnchorPane.rightAnchor="204.2">
+                                            <font>
+                                                <Font name="Lucida Calligraphy Italic" size="33.0" />
+                                            </font>
+                                            <textFill>
+                                                <LinearGradient endX="1.0" endY="1.0">
+                                                    <stops>
+                                                        <Stop>
+                                                            <color>
+                                                                <Color red="0.21968810260295868" green="0.3312378227710724" blue="0.3684210479259491" />
+                                                            </color>
+                                                        </Stop>
+                                                        <Stop offset="0.10767160161507403">
+                                                            <color>
+                                                                <Color red="0.07629629969596863" green="0.1711357980966568" blue="0.20000000298023224" />
+                                                            </color>
+                                                        </Stop>
+                                                        <Stop offset="0.23956931359353972">
+                                                            <color>
+                                                                <Color red="0.06666667014360428" green="0.3166666626930237" blue="0.4000000059604645" />
+                                                            </color>
+                                                        </Stop>
+                                                        <Stop offset="1.0">
+                                                            <color>
+                                                                <Color red="9.356724913232028E-4" green="0.18970760703086853" blue="0.2526315748691559" />
+                                                            </color>
+                                                        </Stop>
+                                                    </stops>
+                                                </LinearGradient>
+                                            </textFill>
+                                        </Label>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </center>
+                    <right>
+                        <AnchorPane prefHeight="610.0" prefWidth="299.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane fx:id="musicform" layoutX="1.0" prefHeight="606.0" prefWidth="301.0" style="-fx-background-color: #dffaff;" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <ImageView fx:id="musicImage" fitHeight="261.0" fitWidth="264.0" layoutX="14.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="325.4" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="22.400000000000034" />
+                                        <Slider fx:id="slider" layoutX="42.0" layoutY="470.0" prefHeight="14.0" prefWidth="137.0" AnchorPane.bottomAnchor="121.99999999999997" AnchorPane.leftAnchor="42.0" AnchorPane.rightAnchor="120.80000000000004" />
+                                        <Label fx:id="namemusic" layoutX="16.0" layoutY="322.0" prefHeight="52.0" prefWidth="126.0" text="Em không thể" AnchorPane.bottomAnchor="232.39999999999998" AnchorPane.leftAnchor="16.0">
+                                            <font>
+                                                <Font name="Cambria" size="13.0" />
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="nameartist" alignment="CENTER_RIGHT" layoutX="178.0" layoutY="313.0" prefHeight="56.0" prefWidth="107.0" text="Vũ Thanh Vân" AnchorPane.bottomAnchor="232.8" AnchorPane.rightAnchor="14.800000000000011">
+                                            <font>
+                                                <Font name="Cambria" size="13.0" />
+                                            </font>
+                                        </Label>
+                                        <ImageView fx:id="stop" fitHeight="40.0" fitWidth="46.0" layoutX="132.0" layoutY="369.0" onMouseClicked="#pasusemussic" visible="false" AnchorPane.bottomAnchor="197.39999999999998" AnchorPane.leftAnchor="132.0" AnchorPane.rightAnchor="122.80000000000001">
+                                            <image>
+                                                <Image url="@../Client/image/stop.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ComboBox fx:id="speekbox" layoutX="201.0" layoutY="462.0" onMouseClicked="#changeSpeed" prefHeight="30.0" prefWidth="81.0" promptText="Speed" style="-fx-background-color: #dffaff;" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="113.99999999999997" AnchorPane.rightAnchor="18.200000000000017" />
+                                        <ProgressBar fx:id="progressBar" layoutX="14.0" layoutY="432.0" prefHeight="15.0" prefWidth="270.0" progress="0.0" stylesheets="@../Client/Client.css" AnchorPane.bottomAnchor="163.99999999999997" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="16.000000000000057" />
+                                        <ImageView fx:id="play" fitHeight="27.0" fitWidth="26.0" layoutX="142.0" layoutY="376.0" onMouseClicked="#broadcastagain" AnchorPane.bottomAnchor="203.39999999999998" AnchorPane.leftAnchor="142.0" AnchorPane.rightAnchor="131.6">
+                                            <image>
+                                                <Image url="@../Client/image/play1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fx:id="volMax" fitHeight="28.0" fitWidth="30.0" layoutX="49.0" layoutY="509.0" visible="false">
+                                            <image>
+                                                <Image url="@../Client/image/volumeMin.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fx:id="volMin" fitHeight="21.0" fitWidth="21.0" layoutX="15.0" layoutY="468.0" AnchorPane.bottomAnchor="117.39999999999998" AnchorPane.leftAnchor="15.0">
+                                            <image>
+                                                <Image url="@../Client/image/volumeMax.png" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fx:id="emkothe" fitHeight="260.0" fitWidth="263.0" layoutX="15.0" layoutY="21.0" AnchorPane.bottomAnchor="325.4" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="22.600000000000023">
+                                            <image>
+                                                <Image url="@../Client/image/Emkhongjpg.jpg" />
+                                            </image>
+                                        </ImageView>
+                                        <ImageView fx:id="reset" fitHeight="23.0" fitWidth="22.0" layoutX="210.0" layoutY="378.0" onMouseClicked="#resetMedia" AnchorPane.bottomAnchor="203.39999999999998" AnchorPane.rightAnchor="68.80000000000001">
+                                            <image>
+                                                <Image url="@../Client/image/reset1.png" />
+                                            </image>
+                                        </ImageView>
+                                        <Label fx:id="playTime11" layoutX="241.0" layoutY="409.0" prefHeight="18.0" prefWidth="39.0" text="00.00" AnchorPane.bottomAnchor="178.99999999999997" AnchorPane.leftAnchor="240.8" AnchorPane.rightAnchor="20.60000000000001" />
+                                        <Label fx:id="playTime" layoutX="201.0" layoutY="409.0" prefHeight="18.0" prefWidth="32.0" text="00.00" AnchorPane.bottomAnchor="179.0" AnchorPane.leftAnchor="201.0" AnchorPane.rightAnchor="68.0" />
+                                        <Label layoutX="234.0" layoutY="408.0" prefHeight="18.0" prefWidth="6.0" text="/" AnchorPane.bottomAnchor="179.99999999999997" AnchorPane.leftAnchor="233.6" AnchorPane.rightAnchor="60.40000000000001" />
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </right>
+                </BorderPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

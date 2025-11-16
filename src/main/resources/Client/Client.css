@@ -1,0 +1,186 @@
+.rounded-bottom-border{
+   -fx-background-radius: 0 0 10 10;
+   -fx-border-color: black;
+   -fx-border-radius: 0 0 10 10;
+   -fx-border-width: 1px;
+}
+.rounded-top-border{
+    -fx-background-radius: 10 10 0 0;
+    -fx-border-color: black;
+    -fx-border-radius: 10 10 0 0;
+    -fx-border-width: 1px;
+}
+.button {
+    -fx-background-color: cyan;
+    -fx-border-radius: 10 10 10 10;
+    -fx-background-radius: 10 10 10 10;
+    -fx-border-color: white;
+    -fx-border-width: 2px;
+}
+.button:hover{
+    -fx-background-color: #e8ffff;
+    -fx-border-color: #32ebff;
+    -fx-border-width: 2px;
+}
+.border1{
+    -fx-background-radius: 10 10 10 10;
+    -fx-border-color: black;
+    -fx-border-radius: 10 10 10 10;
+    -fx-border-width: 1px;
+}
+.rounded-top-border2{
+    -fx-background-radius: 5 5 0 0;
+    -fx-border-color: black;
+    -fx-border-radius: 5 5 0 0;
+    -fx-border-width: 1px;
+}
+.search-bt{
+    -fx-background-radius: 25 25 25 25;
+    -fx-border-color: black;
+    -fx-border-radius: 25 25 25 25;
+    -fx-border-width: 1px;
+    -fx-padding: 0px 0px 0px 50px;
+}
+.search-lb{
+    -fx-background-radius: 5 5 0 0;
+    -fx-border-color: #555555;
+    -fx-border-radius: 5 5 0 0;
+    -fx-border-width: 1px;
+    -fx-text-fill: #F5F5F5;
+}
+.card {
+    -fx-background-color: #79d5ea;
+    -fx-background-radius: 10 10 10 10;
+    -fx-border-radius: 10 10 10 10;
+    -fx-border-color: #92e6ec;
+    -fx-border-width: 1px;
+}
+
+.button1 {
+    -fx-background-color: cyan;
+    -fx-background-radius: 20 20 20 20;
+    -fx-border-radius: 20 20 20 20;
+    -fx-border-color: white;
+    -fx-border-width: 1px;
+    -fx-opacity: 0;
+    -fx-transition: -fx-opacity 0.5s;
+}
+
+.card:hover{
+    -fx-background-color: #a8eef4;
+    -fx-border-width: 1px;
+    -fx-border-color: #79d5ea;
+}
+.card:hover .button1 {
+    -fx-opacity: 1;
+}
+.card2 {
+    -fx-background-color: #00000000;
+    -fx-background-radius: 10 10 10 10;
+    -fx-border-radius: 10 10 10 10;
+}
+
+.scroll-pane .scroll-bar:vertical,
+.scroll-pane .scroll-bar:horizontal {
+    -fx-opacity: 0;
+}
+
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+}
+
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+.SC-border {
+    -fx-background-color: white;
+}
+.border2{
+    -fx-background-radius: 5 5 5 5;
+    -fx-border-color: transparent;
+    -fx-border-radius: 5 5 5 5;
+    -fx-border-width: 0.5px;
+}
+
+#musicform {
+    -fx-background-color: #00FFFF;
+}
+
+
+
+
+#play, #stop, #reset {
+    -fx-cursor: hand;
+}
+
+#play:hover, #stop:hover, #reset:hover {
+    -fx-opacity: 0.8;
+}
+
+#stop {
+    -fx-background-color: transparent;
+    -fx-opacity: 0.9;
+}
+
+#reset {
+    -fx-background-color: transparent;
+    -fx-opacity: 0.9;
+}
+
+
+#speekbox {
+    -fx-font-size: 13px;
+    -fx-font-family: "Cambria";
+    -fx-border-color: linear-gradient(to bottom right, #08a4a4, #06b4a0);
+    -fx-text-fill: #FFFFFF;
+}
+
+
+.progress-bar {
+    -fx-pref-height: 10px;
+    -fx-background-color: transparent;
+}
+
+
+.progress-bar .track {
+    -fx-background-color: #BBBBBB;
+}
+
+
+.progress-bar .bar {
+    -fx-background-color: #00FFFF;
+}
+.button3 {
+    -fx-background-color: cyan;
+    -fx-background-radius: 25 25 25 25;
+    -fx-border-radius: 25 25 25 25;
+    -fx-border-color: white;
+    -fx-border-width: 2px;
+}
+.button3:hover{
+    -fx-background-color: white;
+    -fx-border-color: #79d5ea;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25 25 25 25
+
+}
+.button4 {
+    -fx-background-color: cyan;
+    -fx-background-radius: 20 20 20 20;
+    -fx-border-radius: 20 20 20 20;
+    -fx-border-color: white;
+    -fx-border-width: 1px;
+}
+.button4:hover{
+    -fx-background-color: white;
+    -fx-border-color: #79d5ea;
+    -fx-border-width: 1px;
+    -fx-border-radius: 20 20 20 20;
+
+}
+

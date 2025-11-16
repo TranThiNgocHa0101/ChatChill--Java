@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="541.0"
+           prefWidth="327.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.chatchill.Home.LoginClient">
+   <AnchorPane prefHeight="542.0" prefWidth="327.0" style="-fx-background-color: white;">
+      <AnchorPane fx:id="loginForm" layoutX="10.0" layoutY="6.0" prefHeight="529.0" prefWidth="306.0"
+                  style="-fx-background-color: white;">
+         <children>
+            <ImageView fitHeight="56.0" fitWidth="61.0" layoutX="123.0" layoutY="14.0">
+               <image>
+                  <Image url="@image/iconlogin.png"/>
+               </image>
+            </ImageView>
+            <Label alignment="CENTER" layoutX="89.0" layoutY="64.0" prefHeight="35.0" prefWidth="129.0"
+                   text="Sign in Account">
+               <font>
+                  <Font name="Arial Bold" size="16.0"/>
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.03200000151991844" green="0.556670069694519" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.20861372812920584">
+                           <color>
+                              <Color red="0.03200000151991844" green="0.5844466686248779" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.0235294122248888" green="0.7058823704719543" blue="0.6274510025978088"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <TextField fx:id="username_signin" layoutX="39.0" layoutY="171.0" prefHeight="26.0" prefWidth="229.0"
+                       promptText="Username" styleClass="textField" stylesheets="@signup.css"/>
+            <PasswordField fx:id="pass_signin" layoutX="38.0" layoutY="213.0" prefHeight="26.0" prefWidth="230.0"
+                           promptText="Password" styleClass="textField" stylesheets="@signup.css"/>
+            <TextField fx:id="showPass_signin" layoutX="38.0" layoutY="206.0" prefHeight="26.0" prefWidth="230.0"
+                       visible="false"/>
+            <CheckBox fx:id="showPass" layoutX="39.0" layoutY="249.0" mnemonicParsing="false" onAction="#ShowPass"
+                      prefHeight="18.0" prefWidth="111.0" text="Show Password" textFill="#000000e0"/>
+            <Button fx:id="loginbtn" layoutX="88.0" layoutY="305.0" mnemonicParsing="false" onAction="#LoginBtn"
+                    prefHeight="35.0" prefWidth="130.0" styleClass="btn" stylesheets="@signup.css" text="Login">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button fx:id="createbtn" layoutX="78.0" layoutY="462.0" mnemonicParsing="false"
+                    onAction="#switchFormLogin" prefHeight="27.0" prefWidth="150.0" styleClass="btn"
+                    stylesheets="@signup.css" text="Create Account ">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Label alignment="CENTER" layoutX="85.0" layoutY="427.0" prefHeight="26.0" prefWidth="130.0"
+                   text="Register account ">
+               <font>
+                  <Font name="Arial Bold" size="12.0"/>
+               </font>
+            </Label>
+            <Hyperlink fx:id="Forgot_signin" layoutX="177.0" layoutY="246.0" onAction="#switchFormLogin"
+                       prefHeight="24.0" prefWidth="102.0" text="Forgot Password"/>
+            <ComboBox fx:id="select_signin" layoutX="51.0" layoutY="129.0" onAction="#switchFormSelect"
+                      prefWidth="150.0" promptText="Select" styleClass="select" stylesheets="@signup.css"/>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="SignUpForm" layoutX="10.0" layoutY="6.0" prefHeight="529.0" prefWidth="306.0"
+                  style="-fx-background-color: white;" visible="false">
+         <children>
+            <ImageView fitHeight="56.0" fitWidth="61.0" layoutX="123.0" layoutY="14.0">
+               <image>
+                  <Image url="@image/iconlogin.png"/>
+               </image>
+            </ImageView>
+            <Label alignment="CENTER" layoutX="81.0" layoutY="64.0" prefHeight="35.0" prefWidth="144.0"
+                   text="Sign up Account">
+               <font>
+                  <Font name="Arial Bold" size="16.0"/>
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.03200000151991844" green="0.556670069694519" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.20861372812920584">
+                           <color>
+                              <Color red="0.03200000151991844" green="0.5844466686248779" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.0235294122248888" green="0.7058823704719543" blue="0.6274510025978088"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <TextField fx:id="Username_SignUp" layoutX="39.0" layoutY="212.0" prefHeight="26.0" prefWidth="229.0"
+                       promptText="Username" styleClass="textField" stylesheets="@signup.css"/>
+            <PasswordField fx:id="Pass_SignUp" layoutX="38.0" layoutY="251.0" prefHeight="26.0" prefWidth="230.0"
+                           promptText="Password" styleClass="textField" stylesheets="@signup.css"/>
+            <Button fx:id="Signupbtn" layoutX="88.0" layoutY="351.0" mnemonicParsing="false" onAction="#regisster"
+                    prefHeight="35.0" prefWidth="130.0" styleClass="btn" stylesheets="@signup.css" text="Sign Up">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button fx:id="Signinbtn" layoutX="78.0" layoutY="462.0" mnemonicParsing="false"
+                    onAction="#switchFormLogin" prefHeight="27.0" prefWidth="150.0" styleClass="btn"
+                    stylesheets="@signup.css" text="Login Account ">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Label alignment="CENTER" layoutX="88.0" layoutY="435.0" prefHeight="26.0" prefWidth="130.0"
+                   text="Sign in account ">
+               <font>
+                  <Font name="Arial Bold" size="12.0"/>
+               </font>
+            </Label>
+            <TextField fx:id="Email_SignUp" layoutX="39.0" layoutY="173.0" prefHeight="26.0" prefWidth="229.0"
+                       promptText="Email Address" styleClass="textField" stylesheets="@signup.css"/>
+            <PasswordField fx:id="Confirm_SignUp" layoutX="38.0" layoutY="289.0" prefHeight="26.0" prefWidth="230.0"
+                           promptText="Confirm Password" styleClass="textField" stylesheets="@signup.css"/>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ForgotFom" layoutX="10.0" layoutY="8.0" prefHeight="529.0" prefWidth="306.0"
+                  style="-fx-background-color: white;" visible="false">
+         <children>
+            <Label alignment="CENTER" layoutX="82.0" layoutY="70.0" prefHeight="35.0" prefWidth="144.0"
+                   text="Forget Password">
+               <font>
+                  <Font name="Arial Bold" size="16.0"/>
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.03200000151991844" green="0.556670069694519" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.20861372812920584">
+                           <color>
+                              <Color red="0.03200000151991844" green="0.5844466686248779" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.0235294122248888" green="0.7058823704719543" blue="0.6274510025978088"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <TextField fx:id="username_Forgot" layoutX="39.0" layoutY="206.0" prefHeight="26.0" prefWidth="229.0"
+                       promptText="Username" styleClass="textField" stylesheets="@signup.css"/>
+            <TextField fx:id="showPass_signin2" layoutX="38.0" layoutY="206.0" prefHeight="26.0" prefWidth="230.0"
+                       visible="false"/>
+            <Button fx:id="Proceedbtn1" layoutX="88.0" layoutY="305.0" mnemonicParsing="false"
+                    onAction="#forgotPassword" prefHeight="35.0" prefWidth="130.0" styleClass="btn"
+                    stylesheets="@signup.css" text="Proceed">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button fx:id="Backbtn1" layoutX="78.0" layoutY="462.0" mnemonicParsing="false"
+                    onAction="#switchFormLogin" prefHeight="27.0" prefWidth="150.0" styleClass="btn"
+                    stylesheets="@signup.css" text="Back">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <ImageView fitHeight="44.0" fitWidth="50.0" layoutX="128.0" layoutY="26.0">
+               <image>
+                  <Image url="@image/password.png"/>
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="PassForm" layoutX="10.0" layoutY="8.0" prefHeight="530.0" prefWidth="306.0"
+                  style="-fx-background-color: white;" visible="false">
+         <children>
+            <Label alignment="CENTER" layoutX="78.0" layoutY="58.0" prefHeight="35.0" prefWidth="150.0"
+                   text="Forget Password">
+               <font>
+                  <Font name="Arial Bold" size="16.0"/>
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.03200000151991844" green="0.556670069694519" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.20861372812920584">
+                           <color>
+                              <Color red="0.03200000151991844" green="0.5844466686248779" blue="0.6399999856948853"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.0235294122248888" green="0.7058823704719543" blue="0.6274510025978088"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <PasswordField fx:id="pass_Pass" layoutX="38.0" layoutY="203.0" prefHeight="26.0" prefWidth="230.0"
+                           promptText="Password" styleClass="textField" stylesheets="@signup.css"/>
+            <Button fx:id="Proceedbtn2" layoutX="88.0" layoutY="314.0" mnemonicParsing="false"
+                    onAction="#changePassword" prefHeight="35.0" prefWidth="130.0" styleClass="btn"
+                    stylesheets="@signup.css" text="Proceed">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button fx:id="Back2" layoutX="78.0" layoutY="462.0" mnemonicParsing="false" onAction="#switchFormLogin"
+                    prefHeight="27.0" prefWidth="150.0" styleClass="btn" stylesheets="@signup.css" text="Back">
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.06729475100942127">
+                           <color>
+                              <Color red="0.019600000232458115" green="0.2696840167045593"
+                                     blue="0.49000000953674316"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.4185733512786001">
+                           <color>
+                              <Color red="0.029999999329447746" green="0.5" blue="0.4103342294692993"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="0.8250336473755043">
+                           <color>
+                              <Color red="0.008265106938779354" green="0.557894766330719" blue="0.4937712848186493"/>
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.015672514215111732" green="0.5328655242919922"
+                                     blue="0.7052631378173828"/>
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <ImageView fitHeight="44.0" fitWidth="50.0" layoutX="128.0" layoutY="14.0">
+               <image>
+                  <Image url="@image/password.png"/>
+               </image>
+            </ImageView>
+            <PasswordField fx:id="confirm_Pass" layoutX="38.0" layoutY="252.0" prefHeight="26.0" prefWidth="230.0"
+                           promptText="Confirm Password" styleClass="textField" stylesheets="@signup.css"/>
+         </children>
+      </AnchorPane>
+   </AnchorPane>
+</StackPane>
